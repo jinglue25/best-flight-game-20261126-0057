@@ -1,8 +1,8 @@
 # Ridgeline Run
 
 [![make.fun bounty](https://make.fun/badge/best-flight-game-20261126-0057.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
-[![jinglue25 rank](https://make.fun/badge/jinglue25/best-flight-game-20261126-0057/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
-[![make.fun reward](https://make.fun/badge/jinglue25/best-flight-game-20261126-0057/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![rank](https://make.fun/badge/best-flight-game-20261126-0057/jinglue25/best-flight-game-20261126-0057/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![reward](https://make.fun/badge/best-flight-game-20261126-0057/jinglue25/best-flight-game-20261126-0057/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
 
 Ridgeline Run is an original chase-view flight game over a seeded alpine valley. Take off from Alder Field, thread eight glowing rings in order, and land gently at North Pass. Its mountains, river, trees, buildings, aircraft, and illuminated instruments are drawn on a 2D canvas using a custom 3D perspective renderer and depth-sorted polygons. Space or a click starts the flight; W/S raises/lowers throttle, Left/Right or A/D banks and turns, Up pitches the nose down, and Down pitches it up. Mouse position also steers: left/right banks, below center raises the nose, and above center lowers it. R restarts. No libraries, external assets, or network requests are used by the game.
 
